@@ -1,0 +1,9 @@
+{
+  "name": "demo-node",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "unikey-tp": "file:../unikey-node"
+  }
+}
